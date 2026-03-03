@@ -36,8 +36,8 @@ the local energy mix (renewables vs fossil fuels).
 
 This project addresses that gap by:
 
--   Calculating carbon intensity metrics\
--   Comparing regional sustainability performance\
+-   Calculating carbon intensity metrics
+-   Comparing regional sustainability performance
 -   Supporting carbon-aware workload decisions
 
 ------------------------------------------------------------------------
@@ -50,42 +50,42 @@ Lower carbon intensity indicates a more energy-efficient region.
 
 The system:
 
-1.  Ingests cloud usage data\
-2.  Cleans and preprocesses the dataset\
-3.  Computes carbon intensity\
-4.  Aggregates metrics by region\
+1.  Ingests cloud usage data
+2.  Cleans and preprocesses the dataset
+3.  Computes carbon intensity
+4.  Aggregates metrics by region
 5.  Displays sustainability insights via an interactive dashboard
 
 ------------------------------------------------------------------------
 
 ## 🛠️ Tech Stack
 
--   Programming Language: Python\
--   Big Data Processing: PySpark\
--   Data Analysis: Pandas\
--   Visualization & UI: Streamlit\
--   Containerization: Docker\
+-   Programming Language: Python
+-   Big Data Processing: PySpark
+-   Data Analysis: Pandas
+-   Visualization & UI: Streamlit
+-   Containerization: Docker
 -   Version Control: Git & GitHub
 
 ------------------------------------------------------------------------
 
 ## 🚀 How to Run Locally
 
-1.  Clone the repository\
+1.  Clone the repository
     git clone
     https://github.com/YOUR_USERNAME/carbonaware-cloud-optimizer.git
 
-2.  Install dependencies\
+2.  Install dependencies
     pip install -r requirements.txt
 
-3.  Run the application\
+3.  Run the application
     streamlit run dashboard/app.py
 
 ------------------------------------------------------------------------
 
 ## 🐳 Run with Docker
 
-docker build -t carbonaware-cloud .\
+docker build -t carbonaware-cloud 
 docker run -p 8501:8501 carbonaware-cloud
 
 Then open: http://localhost:8501
@@ -115,9 +115,9 @@ The dataset is used strictly for academic purposes.
 
 ## 🔮 Future Improvements
 
--   Integration with real-time carbon intensity APIs\
--   Predictive carbon-aware workload scheduling\
--   Integration with cloud orchestration tools\
+-   Integration with real-time carbon intensity APIs
+-   Predictive carbon-aware workload scheduling
+-   Integration with cloud orchestration tools
 -   Automated optimization engine
 
 ------------------------------------------------------------------------
