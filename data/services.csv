@@ -1,0 +1,11 @@
+service,service_name,service_type
+compute_engine,Compute Engine,Compute
+cloud_storage,Cloud Storage,Storage
+bigquery,BigQuery,Analytics
+vertex_ai,Vertex AI,ML
+cloud_functions,Cloud Functions,Serverless
+gke,Google Kubernetes Engine,Compute
+pubsub,Pub/Sub,Messaging
+cloud_sql,Cloud SQL,Database
+cloud_loadbalancer,Load Balancer,Networking
+genai_api,Generative AI API,ML

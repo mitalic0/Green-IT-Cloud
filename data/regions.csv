@@ -1,0 +1,9 @@
+region,region_name,continent,carbon_intensity_gco2_kwh
+europe-north1,Finland,Europe,40
+europe-west1,Belgium,Europe,180
+us-central1,"Iowa, USA",North America,400
+us-east1,"South Carolina, USA",North America,350
+asia-south1,"Delhi, India",Asia,600
+asia-northeast1,"Tokyo, Japan",Asia,500
+australia-southeast1,"Sydney, Australia",Oceania,650
+me-central1,"Doha, Qatar",Middle East,700

@@ -1,0 +1,11 @@
+service,energy_coefficient
+compute_engine,0.25
+cloud_storage,0.005
+bigquery,0.1
+vertex_ai,0.5
+cloud_functions,0.005
+gke,0.25
+pubsub,5e-05
+cloud_sql,0.025
+cloud_loadbalancer,0.0005
+genai_api,0.75

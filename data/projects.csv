@@ -1,0 +1,7 @@
+project_id,project_name,team
+proj-app,Web Application,Product
+proj-analytics,Analytics Platform,Data Science
+proj-finance,Financial Systems,Finance
+proj-hr,HR Portal,HR
+proj-infra,Infrastructure,DevOps
+proj-marketing,Marketing Platform,Marketing
